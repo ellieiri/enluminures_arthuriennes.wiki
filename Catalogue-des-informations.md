@@ -1,18 +1,17 @@
 # **Objets (avec propriétés)**
 
+## Manuscrits enluminés
+
+   * Cote
+   * Titre
+   * Pays
+   * Date
+
 ## Personnes
 
-   * date et lieu de naissance
-   * famille
-   * formation
-   * occupation
-   * publications
-
-## Organisations
-
-   * typlogie
-   * siège
-   * fondation
+   * Commanditaire(s)
+   * Auteur(s)
+   * Atelier
 
 ## Lieux
 
