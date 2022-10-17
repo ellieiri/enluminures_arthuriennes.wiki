@@ -1,6 +1,6 @@
 # **Objets (avec propriétés)**
 
-## Manuscrits enluminés
+## Manuscrits
 
    * Cote
    * Titre
@@ -13,19 +13,11 @@
    * Auteur(s)
    * Atelier
 
-## Lieux
+## Enluminures
 
-   * typologie
-   * coordonnées géographiques
-
-## Oeuvres
-
-   * référence bibliographique
+   * Description (légende)
+   * Présence des femmes
 
 
 ## Relations entre objets
 
-   * personne est élève de personne
-   * personne est membre de organisation
-   * oeuvre a pour auteur personne
-   * oeuvre a lieu de publication
