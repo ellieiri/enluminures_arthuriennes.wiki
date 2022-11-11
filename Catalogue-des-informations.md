@@ -1,6 +1,6 @@
 # **Objets (avec propriétés)**
 
-## Manuscrits
+## Manuscrit
 
    * Cote
    * Titre
@@ -64,4 +64,11 @@
    * Organisation produit dans Lieu géographique
    * Artiste appartient à Organisation
    * Artiste produit Enluminures 
+   * Commanditaire passe commande auprès de Organisation
+   * Commanditaire passe commande auprès de Artiste
+   * Commanditaire commande Manuscrit
+   * Commanditaire originaire de Lieu géographique
+   * Enluminures illustrent Textes
+   * Enluminures illustrent Femmes
+   * Textes parlent de Femmes
 
