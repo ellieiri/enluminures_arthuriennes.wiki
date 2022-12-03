@@ -1,4 +1,4 @@
-**Classes : **
+** Classes : **
 
 artist : pk_artist, name, gender, origin, birth_date, death_date
 
