@@ -4,6 +4,8 @@
 
 * Liste d'enluminures scannées de la BNF : [ici](https://mandragore.bnf.fr/) (lien _Mandragore_, recherche avancée)
 
+* Liste de manuscrits arthuriens (anglais) : [ici](https://en.wikipedia.org/wiki/Chivalric_romance) (lien _Wikipédia_)
+
 ## Artistes
 
 * Liste d'enlumineuses : [ici](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Enlumineuse) (lien _Wikipédia_)
